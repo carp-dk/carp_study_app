@@ -528,9 +528,9 @@
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is collected for the study you are enrolled in.";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone is used to measure the noise level around you. No audio is recorded or saved.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.cachet.carpstudyapp;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = dk.carp.study.app;
 				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
-				PRODUCT_BUNDLE_IDENTIFIER = com.cachet.carpstudyapp.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = dk.carp.study.app.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -649,9 +649,9 @@
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is collected for the study you are enrolled in.";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone is used to measure the noise level around you. No audio is recorded or saved.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.cachet.carpstudyapp;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = dk.carp.study.app;
 				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
-				PRODUCT_BUNDLE_IDENTIFIER = com.cachet.carpstudyapp.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = dk.carp.study.app.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
@@ -731,9 +731,9 @@
 				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is collected for the study you are enrolled in.";
 				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone is used to measure the noise level around you. No audio is recorded or saved.";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.cachet.carpstudyapp;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = dk.carp.study.app;
 				MARKETING_VERSION = "$(FLUTTER_BUILD_NAME)";
-				PRODUCT_BUNDLE_IDENTIFIER = com.cachet.carpstudyapp.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = dk.carp.study.app.watchkitapp;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
