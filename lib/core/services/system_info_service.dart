@@ -52,7 +52,7 @@ class SystemInfoService {
     PackageInfo packageInfo = await PackageInfo.fromPlatform();
     AppVersionResult result = await AppVersionUpdate.checkForUpdates(
       playStoreId: packageInfo.packageName,
-      appleId: '1569798025',
+      appleId: '6848024027',
       country: 'dk',
     );
     return result.canUpdate;
@@ -63,7 +63,7 @@ class SystemInfoService {
     final info = await PackageInfo.fromPlatform();
     final url = Platform.isAndroid
         ? Uri.parse('https://play.google.com/store/apps/details?id=${info.packageName}')
-        : Uri.parse('https://apps.apple.com/app/1569798025');
+        : Uri.parse('https://apps.apple.com/app/6848024027');
     if (await canLaunchUrl(url)) await launchUrl(url);
   }
 }
