@@ -11,7 +11,7 @@
 		<key>CFBundleDevelopmentRegion</key>
 		<string>$(DEVELOPMENT_LANGUAGE)</string>
 		<key>CFBundleDisplayName</key>
-		<string>CARP Studies</string>
+		<string>CARP Study</string>
 		<key>CFBundleExecutable</key>
 		<string>$(EXECUTABLE_NAME)</string>
 		<key>CFBundleIdentifier</key>
@@ -47,7 +47,7 @@
 				<key>CFBundleURLIconFile</key>
 				<string>carp_logo</string>
 				<key>CFBundleURLName</key>
-				<string>com.cachet.carpstudyapp</string>
+				<string>dk.carp.study.app</string>
 				<key>CFBundleURLSchemes</key>
 				<array>
 					<string>carp-studies</string>
