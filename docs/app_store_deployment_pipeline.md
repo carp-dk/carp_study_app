@@ -159,7 +159,7 @@ Similarly we can upload to test tracks using the following commands. Here we upl
 
 ## TestFlight - iOS
 
-Navigate to [App Store Connect](https://appstoreconnect.apple.com/apps/1569798025/distribution/ios/version/inflight) (credentials for login in 1Password).
+Navigate to [App Store Connect](https://appstoreconnect.apple.com/apps/6848024027/distribution/ios/version/inflight) (credentials for login in 1Password).
 
 Under Xcode Cloud/Manage Workflows there are 4 workflows.
 
