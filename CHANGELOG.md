@@ -1,5 +1,30 @@
+## 5.2.1
+
+* data of studies with a protocol from before CAMS 2.0 is uploaded again - CAWS rejected every upload, since the app
+  expected `completedapptask.<type>` data streams the study never had (#762). Data already stored on the phone is uploaded too
+  (carp_mobile_sensing 3.0.4, carp_backend 3.0.1, carp_survey_package 3.0.1, carp_health_package 4.2.1)
+
+## 5.2.0
+
+* Android shows one foreground notification: background sensing takes priority over the location one
+  (carp_mobile_sensing 3.0.2, carp_context_package 3.0.1)
+* participant data page (sex, language, occupation, education) in Research Package style (#734)
+* tasks only show the current study's tasks (#733); image task can pick from the gallery (#750)
+* health permission steps only when needed (#732)
+* sv, nb, fi, de, fr, it and pt translations (#736)
+* AGP 9.0.1 / Gradle 9.1.0
+* carp_core 3.0.0, carp_mobile_sensing 3.0.0, carp_webservices 5.0.0, carp_backend 3.0.0 and the 3.x sampling packages (carp.sensing-flutter #671, #672)
+* the informed consent is stored as JSON and decoded in `ConsentService`; the home page listens to `Study.events`
+* drops the temporary `carp_backend` git override (#659)
+
 ## 5.1.0
 
+* Apple Watch uses `carp_aware_package` 1.1.0; Connections is iOS-only
+
+* iOS uses Swift Package Manager (CocoaPods only for plugins without SPM support); minimum iOS 16
+* Apple Watch support via `carp_aware_package`: the `CARPWatch Watch App` watchOS target collects
+  motion, heart rate, battery, noise etc. and the phone receives it as an `AppleWatchDevice`
+* Movesense uses `carp_movesense_package` 4.0.0, which runs on `movesense_plus` 2.x (replaces the discontinued `carp_movesense_flutter`)
 * local deployment mode works like dev/test behind a `Backend` interface (`CarpBackend`, `LocalBackend`):
   any sign-in works, the one invitation is `assets/carp/resources/protocol.json`, nothing is saved between runs
 * `flutter run` defaults to local mode in debug builds; release builds still default to production

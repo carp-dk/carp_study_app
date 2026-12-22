@@ -9,6 +9,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "99.0.0"
+  activity_recognition_flutter:
+    dependency: transitive
+    description:
+      name: activity_recognition_flutter
+      sha256: "81cfcec9f7b0f7dffb9328f90b6d6f4439ba7596383be8d48ae80c5b96bda94b"
+      url: "https://pub.dev"
+    source: hosted
+    version: "7.0.0"
   air_quality:
     dependency: transitive
     description:
@@ -93,10 +101,10 @@ packages:
     dependency: transitive
     description:
       name: audio_streamer
-      sha256: aed4bc55f57d65953b16344f5848239e1c9bd058cf5a6c23d7b4173f337d4ea8
+      sha256: "3cd4550110659e788ccc122f23770d43e3b81fda43c3e23d5999d04f08ef0768"
       url: "https://pub.dev"
     source: hosted
-    version: "4.3.0"
+    version: "5.0.0"
   audioplayers:
     dependency: transitive
     description:
@@ -301,99 +309,98 @@ packages:
     dependency: "direct main"
     description:
       name: carp_audio_package
-      sha256: "8080ef1d447ee0e6b7f76f7ead54a778fde91715f1c1c5368478e87ebf117c81"
+      sha256: ee284d47318dbfeebd364e9a903d7bea6669f0bdbe97139cd84bf653180e96c6
       url: "https://pub.dev"
     source: hosted
-    version: "2.1.0"
+    version: "2.2.0"
+  carp_aware_package:
+    dependency: "direct main"
+    description:
+      name: carp_aware_package
+      sha256: "3536332140dc49f734218d6a15abe74a8aa1681dfc91b29c794aea58698b60ec"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.2.0"
   carp_backend:
     dependency: "direct main"
     description:
       name: carp_backend
-      sha256: c3c2cb3dbb1ea8ba6f23a74ad00084033264d6d9d0625fff8a90382338fd9cc3
+      sha256: ec6a10d79e66feeb6a17cb972af28fb7865f19636fe0bb5e7e0a042967be92c5
       url: "https://pub.dev"
     source: hosted
-    version: "2.1.1"
+    version: "3.0.1"
   carp_connectivity_package:
     dependency: "direct main"
     description:
       name: carp_connectivity_package
-      sha256: ff6085b33e756218056c5113dac0387b1a061d2d5c2760e759b09e1c8ce5e98e
+      sha256: "6441d92e0e88d7b6e4afe44164b71e5401c2c4ab31ef1a0e89ffd8709395a224"
       url: "https://pub.dev"
     source: hosted
-    version: "2.2.1"
+    version: "2.3.0"
   carp_context_package:
     dependency: "direct main"
     description:
       name: carp_context_package
-      sha256: "1fb56bedad8efacb5a8aa9dfad8d00a16e4dd3d9119c4bd91aa66004adb79150"
+      sha256: "69f932894cd43b3488c3aa34fc71582a49d27ef895c6fd8f0c77dd4ef43fe025"
       url: "https://pub.dev"
     source: hosted
-    version: "2.1.1"
+    version: "3.0.1"
   carp_core:
     dependency: "direct main"
     description:
       name: carp_core
-      sha256: "50f8f1d2eda639682f3aa5b5f24f624daf35dd9701bccbbae0a593eb86188821"
+      sha256: c0c532e9a9482df1f3194db0259376afdcd9c835239f2a957dc479099c5a71c4
       url: "https://pub.dev"
     source: hosted
-    version: "2.2.2"
+    version: "3.0.2"
   carp_health_package:
     dependency: "direct main"
     description:
-      path: "packages/carp_health_package"
-      ref: b43bb9e6584e725777c468f61acf0964b24f5dc9
-      resolved-ref: b43bb9e6584e725777c468f61acf0964b24f5dc9
-      url: "https://github.com/carp-dk/carp.sensing-flutter.git"
-    source: git
-    version: "4.1.2"
+      name: carp_health_package
+      sha256: cd67b6a2f6f821dd63b6107ce1111494335abb4dc8ce7d711f067f90da0765a2
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.2.1"
   carp_mobile_sensing:
     dependency: "direct main"
     description:
       name: carp_mobile_sensing
-      sha256: f0be50af0a18bc5c91e0648c9a22e1416a4a951ac1113be07e4028cc62190fc9
+      sha256: "34a25bae284e987893f82146d87444261076c1d646f9e5b467109ed162d10d13"
       url: "https://pub.dev"
     source: hosted
-    version: "2.5.1"
-  carp_movesense_flutter:
-    dependency: transitive
-    description:
-      name: carp_movesense_flutter
-      sha256: b7317f260921cef2a89f3dcb4eb1cee71311134fe3e4f18fad48e80e51bdd8c0
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.1.1"
+    version: "3.0.4"
   carp_movesense_package:
     dependency: "direct main"
     description:
       name: carp_movesense_package
-      sha256: "2095485f3312f8e08ff051a9138b45c38d9ab7bec8c7f92b98b87ff281e20d9b"
+      sha256: "98c7ac8ba26eda997bbcaf2322428ecfe1f9600e7b063e675f6fa0ec94cfd08d"
       url: "https://pub.dev"
     source: hosted
-    version: "3.1.0"
+    version: "4.1.0"
   carp_polar_package:
     dependency: "direct main"
     description:
       name: carp_polar_package
-      sha256: fef7e3cef3e8b02e8824560370058e7411fec5a52eb0fec241fc23ade790d9de
+      sha256: "65437461f05d4f3150f817892dcccb11b363111c39e0507a5b4397ba13d349eb"
       url: "https://pub.dev"
     source: hosted
-    version: "2.1.0"
+    version: "2.2.0"
   carp_serializable:
     dependency: "direct main"
     description:
       name: carp_serializable
-      sha256: "4a78993c03577902f9996e29982c406d5d3c838fa174f18cc0eb53f49b352abd"
+      sha256: efeac6afbc85c3763fac382647cec6395368cf4c3ecfea4d2d10f95d99c03705
       url: "https://pub.dev"
     source: hosted
-    version: "3.0.0"
+    version: "3.0.2"
   carp_survey_package:
     dependency: "direct main"
     description:
       name: carp_survey_package
-      sha256: "8b21e4a79530e0da9f7c42be0dc98c3fef5be5cfffc210e9e78bbf588bceee6e"
+      sha256: "4d3c861af2468fe40e2e60cefb54e81eb9bafc16bcfab9fce733d49cfd5f4ae0"
       url: "https://pub.dev"
     source: hosted
-    version: "2.1.1"
+    version: "3.0.1"
   carp_themes_package:
     dependency: "direct main"
     description:
@@ -406,10 +413,10 @@ packages:
     dependency: "direct main"
     description:
       name: carp_webservices
-      sha256: d017b48eb9f86030b936e666aad36f5ba888394e52869cae95602fed518f0ef3
+      sha256: "47bc30866036bb18e126bf5001d110318ddc1c95fd51101d643eef86887d3de6"
       url: "https://pub.dev"
     source: hosted
-    version: "4.4.1"
+    version: "5.0.0"
   characters:
     dependency: transitive
     description:
@@ -462,10 +469,10 @@ packages:
     dependency: "direct main"
     description:
       name: cognition_package
-      sha256: c55c5af02ced4817701e54dba822c51021218093e138155ad77a446dc1c9364c
+      sha256: cbed45f680e51e2d2c04ad4d87a81932427d43bf41c2817525f5ae10c2e403f3
       url: "https://pub.dev"
     source: hosted
-    version: "1.9.1"
+    version: "1.10.1"
   collection:
     dependency: transitive
     description:
@@ -642,14 +649,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.1.0"
-  exception_templates:
-    dependency: transitive
-    description:
-      name: exception_templates
-      sha256: "57adef649aa2a99a5b324a921355ee9214472a007ca257cbec2f3abae005c93e"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.3.2"
   expandable:
     dependency: "direct main"
     description:
@@ -751,14 +750,6 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
-  flutter_activity_recognition:
-    dependency: transitive
-    description:
-      name: flutter_activity_recognition
-      sha256: ffcf1693c4141f7ea7e9a23c6d7931add93e625e103f703e02c98b5952f77de0
-      url: "https://pub.dev"
-    source: hosted
-    version: "4.0.0"
   flutter_appauth:
     dependency: transitive
     description:
@@ -1057,14 +1048,13 @@ packages:
     source: hosted
     version: "2.3.2"
   health:
-    dependency: "direct overridden"
+    dependency: transitive
     description:
-      path: "."
-      ref: "7f4400385a12f7c42f3d89f714af6f085c4de855"
-      resolved-ref: "7f4400385a12f7c42f3d89f714af6f085c4de855"
-      url: "https://github.com/Zeroupper/carp-health-flutter.git"
-    source: git
-    version: "13.3.3"
+      name: health
+      sha256: "8dd9625c9c26379a5753ad24c33af1d3dc5ce1f36f19c03e17c676c2f8fdbb80"
+      url: "https://pub.dev"
+    source: hosted
+    version: "13.3.2"
   hooks:
     dependency: transitive
     description:
@@ -1230,14 +1220,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.0.1"
-  lazy_memo:
-    dependency: transitive
-    description:
-      name: lazy_memo
-      sha256: f3f4afe9c4ccf0f29082213c5319a3711041446fc41cd325a9bf91724d4ea9c8
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.2.5"
   leak_tracker:
     dependency: transitive
     description:
@@ -1278,38 +1260,30 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
-  list_operators:
-    dependency: transitive
-    description:
-      name: list_operators
-      sha256: "480e6726f44c9fc5dd0dbcdec192bfcaad24d4edef366abea572fbbaf6f96575"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.5.1"
   location:
     dependency: transitive
     description:
       name: location
-      sha256: b080053c181c7d152c43dd576eec6436c40e25f326933051c330da563ddd5333
+      sha256: e333df300072f1f8dd59facedbd649443454df5625e0de1bef565fc15f30a41b
       url: "https://pub.dev"
     source: hosted
-    version: "8.0.1"
+    version: "10.2.0"
   location_platform_interface:
     dependency: transitive
     description:
       name: location_platform_interface
-      sha256: ca8700bb3f6b1e8b2afbd86bd78b2280d116c613ca7bfa1d4d7b64eba357d749
+      sha256: a47b6d790eeb7308147293aedec0efb3b62d9f1b10899679be04f91cff664821
       url: "https://pub.dev"
     source: hosted
-    version: "6.0.1"
+    version: "7.1.0"
   location_web:
     dependency: transitive
     description:
       name: location_web
-      sha256: b8e3add5efe0d65c5e692b7a135d80a4015c580d3ea646fa71973e97668dd868
+      sha256: da3812c65ca683c6180790838f551de10122a4887ffbd569360c9cb2d85859b7
       url: "https://pub.dev"
     source: hosted
-    version: "6.0.1"
+    version: "7.0.1"
   logger:
     dependency: transitive
     description:
@@ -1382,6 +1356,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "5.6.4"
+  movesense_plus:
+    dependency: transitive
+    description:
+      name: movesense_plus
+      sha256: d839c21a5c82ea2180873be5790a36ffa3466ce9d7b06f923bd45b5869a9ab6c
+      url: "https://pub.dev"
+    source: hosted
+    version: "2.0.2"
   native_toolchain_c:
     dependency: transitive
     description:
@@ -1426,10 +1408,10 @@ packages:
     dependency: transitive
     description:
       name: noise_meter
-      sha256: a05ffa13ac533e4fcfb1dd772f43d7262c5130c80bbc1bf2842f7b15794f6264
+      sha256: "4bff04b57a7f9719c6cfbe3ef53d43b18c9bbbbf22c1bd25da4804d359c40109"
       url: "https://pub.dev"
     source: hosted
-    version: "5.1.0"
+    version: "6.0.0"
   nonce:
     dependency: transitive
     description:
@@ -1858,10 +1840,10 @@ packages:
     dependency: "direct main"
     description:
       name: research_package
-      sha256: c3ec95285e1c007e27cc4e400b725c0b775b7bbe9767ade2b26447bad45befec
+      sha256: "151345f336cdaa978e3a99b57547b93b0ddefa9f8662f5d99f5640b07c6628fd"
       url: "https://pub.dev"
     source: hosted
-    version: "3.2.0"
+    version: "4.0.0"
   retry:
     dependency: transitive
     description:
@@ -1878,14 +1860,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.28.0"
-  sample_statistics:
-    dependency: transitive
-    description:
-      name: sample_statistics
-      sha256: ba47e4a81f57fc1968472daf392c22ffc5142c42e93a2e9b899e569c3843168a
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.2.2"
   screen_state:
     dependency: transitive
     description:
