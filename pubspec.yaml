@@ -3,7 +3,7 @@ description: The generic CARP study app.
 publish_to: "none"
 # Bump only the version name for a release; the `+N` build number is ignored by CI
 # (Fastlane auto-increments the Play versionCode; iOS uses the Xcode Cloud build number).
-version: 5.2.0+1
+version: 5.2.1+1
 
 environment:
   sdk: ">=3.8.0 <4.0.0"
@@ -15,19 +15,19 @@ dependencies:
 
   carp_serializable: ^3.0.2
   carp_core: ^3.0.2
-  carp_mobile_sensing: ^3.0.2
+  carp_mobile_sensing: ^3.0.4
   carp_context_package: ^3.0.1
   carp_connectivity_package: ^2.3.0
-  carp_survey_package: ^3.0.0
+  carp_survey_package: ^3.0.1
   carp_audio_package: ^2.2.0
   carp_polar_package: ^2.2.0
-  carp_health_package: ^4.2.0
+  carp_health_package: '>=4.2.1 <4.3.0' # 4.3 needs health 14: AGP 9.1 and compileSdk 37
   carp_movesense_package: ^4.1.0
   carp_aware_package: ^1.2.0 # iOS only, needs the CARPWatch watchOS target
   carp_themes_package: ^0.2.1
 
   carp_webservices: ^5.0.0
-  carp_backend: ^3.0.0
+  carp_backend: ^3.0.1
 
   research_package: ^4.0.0
   cognition_package: ^1.10.1
