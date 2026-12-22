@@ -1,3 +1,9 @@
+## 5.2.1
+
+* data of studies with a protocol from before CAMS 2.0 is uploaded again - CAWS rejected every upload, since the app
+  expected `completedapptask.<type>` data streams the study never had (#762). Data already stored on the phone is uploaded too
+  (carp_mobile_sensing 3.0.4, carp_backend 3.0.1, carp_survey_package 3.0.1, carp_health_package 4.3.1)
+
 ## 5.2.0
 
 * Android shows one foreground notification: background sensing takes priority over the location one
