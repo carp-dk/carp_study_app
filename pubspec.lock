@@ -357,10 +357,10 @@ packages:
     dependency: "direct main"
     description:
       name: carp_health_package
-      sha256: fbbf142a3d3ebd539042a36b6a857089178da4124f3a10fcbacae1a30a313fb2
+      sha256: cd67b6a2f6f821dd63b6107ce1111494335abb4dc8ce7d711f067f90da0765a2
       url: "https://pub.dev"
     source: hosted
-    version: "4.3.1"
+    version: "4.2.1"
   carp_mobile_sensing:
     dependency: "direct main"
     description:
@@ -1051,10 +1051,10 @@ packages:
     dependency: transitive
     description:
       name: health
-      sha256: "683d15fdde49a942bacce871faf3090bda3c1f5dad995725337aeb1dfd348e6d"
+      sha256: "8dd9625c9c26379a5753ad24c33af1d3dc5ce1f36f19c03e17c676c2f8fdbb80"
       url: "https://pub.dev"
     source: hosted
-    version: "14.0.0"
+    version: "13.3.2"
   hooks:
     dependency: transitive
     description:

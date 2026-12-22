@@ -21,7 +21,7 @@ dependencies:
   carp_survey_package: ^3.0.1
   carp_audio_package: ^2.2.0
   carp_polar_package: ^2.2.0
-  carp_health_package: ^4.3.1
+  carp_health_package: '>=4.2.1 <4.3.0' # 4.3 needs health 14: AGP 9.1 and compileSdk 37
   carp_movesense_package: ^4.1.0
   carp_aware_package: ^1.2.0 # iOS only, needs the CARPWatch watchOS target
   carp_themes_package: ^0.2.1
